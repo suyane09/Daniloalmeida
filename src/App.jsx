@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import Modalities from './Modalities.jsx'
+import Testimonials from './Testimonials.jsx'
 import Plans from './Plans.jsx'
 import { useSiteEffects } from './effects.js'
 
@@ -554,6 +555,7 @@ export default function App() {
         <TrainingAreas />
         <About />
         <Gallery />
+        <Testimonials />
         <Modalities contactHref={CONTACT_HREF} />
         <Plans makeHref={planHref} />
         <Faq />
