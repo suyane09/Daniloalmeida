@@ -526,6 +526,7 @@ function Footer() {
           <a href={COMPANY_IG_HREF} target="_blank" rel="noopener noreferrer">Instagram @{COMPANY_IG}</a>
         </div>
       </div>
+    <div className="orbit-web-credit" style={{display:"block",width:"100%",textAlign:"center",fontSize:12,lineHeight:1.6,padding:"12px 16px",boxSizing:"border-box",color:"inherit"}}>Desenvolvido por <a href="https://orbitweboficial.vercel.app/" target="_blank" rel="noopener noreferrer" style={{color:"inherit",fontWeight:700,textDecoration:"underline"}}>Orbit Web</a> · Quer um site assim?</div>
     </footer>
   )
 }
